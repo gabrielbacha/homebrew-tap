@@ -1,6 +1,6 @@
 cask "basestudio" do
-  version "1.0.0"
-  sha256 "9cfdd2fa47df02e4e87a63a86340e2907073c0d59659439326fa1cef763dc303"
+  version "1.0.3"
+  sha256 "c6f80bd19d089f6b3c5b8e8df7a21e2b08ed084aa251c39bd2b13bfdd7da959a"
 
   url "https://github.com/gabrielbacha/BaseStudio-releases/releases/download/v#{version}/basestudio-#{version}-mac-arm64.dmg",
       verified: "github.com/gabrielbacha/BaseStudio-releases/"
