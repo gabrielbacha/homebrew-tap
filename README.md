@@ -3,12 +3,8 @@
 Mac apps by Gabriel Bacha.
 
 ```
-brew tap gabrielbacha/tap
-brew trust gabrielbacha/tap
-brew install --cask basestudio
+brew install --cask gabrielbacha/tap/basestudio
 ```
-
-Homebrew 7 asks you to trust a tap that is not its own before it installs from it. If your Homebrew has no `brew trust` command, skip that line.
 
 BaseStudio is a local database and to-do app on Markdown notes and SQLite. It needs macOS 13 or newer on Apple Silicon. The cask also puts the `basestudio` command on your PATH.
 
